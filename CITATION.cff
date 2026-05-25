@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: RESEARCH METHODS"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/RESEARCH_METHODS"
+url: "https://github.com/landau-fund/RESEARCH_METHODS"
+abstract: "Методы исследования, код исследователя, классификация claims и стандарты научной честности."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: RESEARCH METHODS"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/RESEARCH_METHODS"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
